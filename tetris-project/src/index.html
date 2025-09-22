@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="start-screen">
+            <h1>Tetris</h1>
+            <button id="start-button">スタート</button>
+        </div>
+        <div style="display: flex; align-items: flex-start;">
+            <canvas id="game-board" width="300" height="600" style="display:none;"></canvas>
+            <div style="margin-left: 20px; display:none;" id="next-container">
+                <div style="text-align:center;">NEXT</div>
+                <canvas id="next-board" width="120" height="480"></canvas>
+            </div>
+        </div>
+        <div style="margin-bottom: 20px; text-align:center; display:none;" id="hold-container">
+            HOLD
+            <canvas id="hold-board" width="120" height="120"></canvas>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
